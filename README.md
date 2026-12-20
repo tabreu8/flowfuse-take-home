@@ -20,4 +20,4 @@ This is an independent candidate proposal. The roadmap reflects my recommendatio
 
 ## Part 3 · How I worked
 
-[Read the process notes](How-I-worked.md) covering the decisions, assumptions and use of AI behind Part 1. This draft will be updated after Part 2.
+[How I approached the assignment](How-I-worked.md) covers my choices, what could change them, how I used AI and how I split my time between Parts 1 and 2.

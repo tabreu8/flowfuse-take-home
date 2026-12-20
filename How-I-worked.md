@@ -1,35 +1,27 @@
 # How I approached the FlowFuse assignment
 
-*Part 3 draft covering the [platform strategy](FlowFuse-platform-strategy.pdf).*
+## 1. What did I choose to focus on, and why?
 
-## Where I started
+For [Part 1](FlowFuse-platform-strategy.pdf), I wanted to show how I see industrial AI adoption evolving and how FlowFuse can stay one step ahead when so much is uncertain. I deliberately left open how far to go with knowledge graphs. The bigger question for me was how each investment could help customers today and make the next step easier.
 
-I started with how I see industrial customers evolving. Many still struggle with connecting machines, while AI has made them eager to move towards advanced analytics and automation. I mapped how customers use machine data first for operations and then for insight. When they connect machines to enterprise systems, they can automate more of production and gain deeper insight into it.
+A team connecting machines can already save time by automating data collection. As it builds more applications, it also builds up production history and knowledge of how its systems work. FlowFuse can use that context to help the team improve both its applications and its operations. That’s how I see the product growing with its customers.
 
-I then considered what AI changes for Node-RED. If AI makes custom code easier to write, some of the advantage of low-code diminishes. But someone still needs to understand, debug and maintain the systems people build. That led me to the opportunity for FlowFuse to combine AI-assisted development with a visual interface and reliable operation.
+For [Part 2](https://github.com/tabreu8/flowfuse-take-home/issues/1), I chose the AI Agent node because I know Node-RED well enough to describe how someone would build and run an agent inside a flow. I have less experience with the wider FlowFuse platform. Without access to Engineering, I’d have had to make more assumptions to scope a broader platform change.
 
-## What I prioritised and left out
+## 2. What could change my answer?
 
-I used “one step ahead” to decide where to focus. If a team is still connecting machines, it should get value from that work today. Meanwhile, FlowFuse should be developing what that team will need next. I used the three-year roadmap to show how those investments build on each other. First, make it easier to build reliable solutions. Then organise the data and knowledge those solutions generate. Use both to help customers improve their applications and their operations.
+I assumed that reusing existing flows as agent tools would be valuable enough to justify native support. I don’t yet know how much FlowFuse already provides, what Engineering could reuse or how often customers ask for this. Those answers could change both sides of my impact versus effort assessment.
 
-I kept the six-month window as one period. Without knowing the team’s capacity or the gaps customers encounter most often, I couldn’t justify a month-by-month schedule. I also left training our own AI models and building pre-packaged alternatives to MES and ERP systems outside the strategy.
+In my first few months, I’d check which strategic decisions are already in place, walk through the product with Engineering and compare incoming requests with what the Solutions team repeatedly builds. I’d ask integrators to show me where their current approach breaks down. If several customers need the same integration before they can use an agent, building that integration first could get us to the same goal faster.
 
-## How I used AI
+## 3. How did I use AI?
 
-I wrote out my reasoning and the capabilities I thought the first phase should cover. I asked AI to review them, research what FlowFuse already offers and look for market and competitor evidence that supported or contradicted my thinking. I asked it to include consulting reports, white papers and practitioner articles, and to organise the strategy into an interactive document.
+I used AI throughout both parts. I started by writing down my own ideas, then asked AI to research FlowFuse, competitors and the market, including evidence that challenged my thinking. I used it as a brainstorming partner and to produce drafts and the interactive mockup. I edited some sections directly and gave AI detailed feedback to revise others.
 
-I pushed back when the assistant framed the strategy around how much of a knowledge graph FlowFuse should own. My starting point was how customers organise information across databases and a Unified Namespace. I see relational data, graphs and documents as complementary. A customer should be able to start solving problems before modelling the entire factory.
+For example, AI initially drew a special layout for multiple agents. I wanted to preserve how people already build in Node-RED. I asked for ordinary wires between agents when the sequence is fixed, and the option to call another agent as a tool when the next step depends on the input.
 
-I also rejected a technical packaging-line example and a proposed focus on application handover. They displaced my argument about the market. I wanted to keep the first phase broad enough to cover the core capabilities, explain how Solutions and partners can explore advanced opportunities in parallel and show how documentation and operational data can reinforce each other over time.
+## 4. How did I split my time?
 
-I rewrote sections of the draft directly in an editable HTML version. I chose the roadmap priorities, the boundaries for working with partners and the customer outcomes that would count as success. AI helped me check the wording, apply FlowFuse’s visual style and verify the two-page PDF and interactive roadmap.
+**Part 1 took about two hours.** I’d already formed most of the ideas through experience, so I spent most of that time finding a clear way to communicate how they fit together in two pages.
 
-## What could change my answer
-
-The market research cannot tell me which core capabilities cause the most difficulty for FlowFuse customers today. I would look at feature requests and what the Solutions team repeatedly has to build. Lighthouse projects and beta features could help establish which advanced needs carry over to the broader market and which are better served by partners.
-
-In the first few months, I’d compare recent implementations with customers, Solutions and Engineering. Where did teams need help, and what did they have to build again? If customers already manage their documentation and industrial data elsewhere, I’d put more effort into integrating those sources. If several customers independently need the same capability, I’d move it up the roadmap.
-
-## Time allocation
-
-The time split and reasoning will follow once I’ve completed Part 2.
+**Part 2 also took about two hours.** Seeing the idea on screen helped me spot what I wanted to change and explain it to others. I split the time between iterating on the mockup, checking technical approaches, refreshing my market and competitor research and turning the idea into an issue Engineering could pick up.
