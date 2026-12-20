@@ -6,7 +6,7 @@ Developers configure the model, instructions, memory, available tools and expect
 
 Start with a single message and a structured response. Add tools when the agent needs to look something up or take action, and memory when requests are related. Developers can wire agents together like any other nodes or expose one as a tool for another.
 
-[**Open the interactive mockup**](https://htmlpreview.github.io/?https://github.com/tabreu8/flowfuse-take-home/blob/product-review/AI-Agent-Node.html) · [Offline HTML](https://github.com/tabreu8/flowfuse-take-home/blob/product-review/AI-Agent-Node.html)
+[**Open the interactive mockup**](https://htmlpreview.github.io/?https://github.com/tabreu8/flowfuse-take-home/blob/main/AI-Agent-Node.html) · [Offline HTML](https://github.com/tabreu8/flowfuse-take-home/blob/main/AI-Agent-Node.html)
 
 Five simulated flows illustrate capabilities across P0–P2. For offline use, select **Download raw file** on GitHub and open the saved HTML in a browser.
 
@@ -116,7 +116,7 @@ After the P0 release, use adoption data and feedback to reassess P1 and P2 prior
 
 Customer-specific decision rules, approval screens, a separate multi-agent editor and safety-critical control. Local tool selection never publishes a subflow to external clients.
 
-[Hypothetical issue · Expose a subflow as an MCP tool with one toggle](https://github.com/tabreu8/flowfuse-take-home/blob/product-review/Subflow-MCP-Issue.md).
+[Hypothetical issue · Expose a subflow as an MCP tool with one toggle](https://github.com/tabreu8/flowfuse-take-home/blob/main/Subflow-MCP-Issue.md).
 
 ## Success
 
