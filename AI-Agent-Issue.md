@@ -1,13 +1,13 @@
 # Add an AI Agent node with structured output, tool calling and memory
 
-## What
 Introduce a native AI Agent node for Node-RED so developers can add AI-driven decisions and actions to existing flows.
 
 Developers configure the model, instructions, memory, available tools and expected output, while retaining control over execution, approvals and integration with existing systems.
 
 [Interactive mockup](AI-Agent-Node.html) · Five simulated flows illustrate capabilities across P0–P2.
 
-## Why
+<details>
+<summary><strong>Why</strong></summary>
 
 Industrial integrators already use Node-RED to connect machines and business systems. As customers move beyond individual model calls, they need a way to let agents choose tools while retaining control over which actions run, who approves them and how to diagnose failures. FlowFuse can build on the integrations and business logic customers already have.
 
@@ -19,13 +19,18 @@ Teams can reuse the same building blocks for alarm investigation, operator chat,
 
 Many customers are still exploring AI. I expect demand for these applications to grow as teams see what others have deployed. Building the foundations now would put FlowFuse one step ahead of that demand.
 
-## Validate the opportunity
+</details>
+
+<details>
+<summary><strong>Validate the opportunity</strong></summary>
 
 [Community nodes](https://flows.nodered.org/node/node-red-contrib-ai-agent) already support memory and tools. Ask the Solutions team, integrators and community members where those nodes or ordinary flows fall short and which capabilities they would reuse.
 
 Compare the proposed node with existing approaches across three tasks — building a chatbot, extracting complex data and generating reports using tools. Measure time to the first correct result and how consistently teams can reproduce it. If existing options already meet production needs, reconsider the investment or extend a community node.
 
 After the P0 release, use adoption data and feedback to reassess P1 and P2 priorities.
+
+</details>
 
 ## Capabilities and priorities
 
@@ -66,7 +71,8 @@ After the P0 release, use adoption data and feedback to reassess P1 and P2 prior
 - [ ] Invalid structured output, exhausted budgets and timeouts trigger Catch and identify the failed step. Approval waiting does not consume active execution time.
 - [ ] With memory enabled, a missing `msg.sessionId` triggers Catch. History cannot cross agent, caller or session boundaries.
 
-## P1 acceptance criteria
+<details>
+<summary><strong>P1 acceptance criteria</strong></summary>
 
 ### Core
 
@@ -78,7 +84,10 @@ After the P0 release, use adoption data and feedback to reassess P1 and P2 prior
 
 - [ ] The node blocks direct and indirect circular agent calls.
 
-## P2 acceptance criteria
+</details>
+
+<details>
+<summary><strong>P2 acceptance criteria</strong></summary>
 
 ### Core
 
@@ -89,6 +98,8 @@ After the P0 release, use adoption data and feedback to reassess P1 and P2 prior
 ### Edge Cases
 
 - [ ] Reusing a library tool never transfers credentials between instances. Each instance must supply its own required credentials.
+
+</details>
 
 ## Related work outside this issue
 
