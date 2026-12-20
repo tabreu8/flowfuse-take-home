@@ -16,9 +16,13 @@ In my first few months, I’d check which strategic decisions are already in pla
 
 ## 3. How did I use AI?
 
-I used AI throughout both parts. I started by writing down my own ideas, then asked AI to research FlowFuse, competitors and the market, including evidence that challenged my thinking. I used it as a brainstorming partner and to produce drafts and the interactive mockup. I edited some sections directly and gave AI detailed feedback to revise others.
+I used AI throughout both parts, but I always started by putting my own ideas on paper. Then I asked AI to research FlowFuse, competitors and the wider market, looking for evidence that supported or challenged my thinking.
 
-For example, AI initially drew a special layout for multiple agents. I wanted to preserve how people already build in Node-RED. I asked for ordinary wires between agents when the sequence is fixed, and the option to call another agent as a tool when the next step depends on the input.
+I used AI to draft the deliverables and build the interactive mockup. At each iteration, I asked it to critique my reasoning and assess how clearly the work communicated what I meant. I made some edits myself and gave AI detailed notes for others.
+
+I’d estimate I kept about 90% of my original ideas, including the strategy, reasoning, structure and how I wanted to present the argument. For example, I pushed back when AI introduced a special layout for multiple agents. I wanted to show how developers could use familiar Node-RED wiring or call another agent as a tool.
+
+I took on board some technical suggestions, including how to handle execution limits. For Part 2, I also accepted most of the suggestions on wording and how to communicate the requirements to engineering.
 
 ## 4. How did I split my time?
 
