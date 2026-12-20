@@ -2,30 +2,36 @@
 
 ## 1. What did I choose to focus on, and why?
 
-For [Part 1](FlowFuse-platform-strategy.pdf), I wanted to show how I see industrial AI adoption evolving and how FlowFuse can stay one step ahead when so much is uncertain. I deliberately left open how far to go with knowledge graphs. The bigger question for me was how each investment could help customers today and make the next step easier.
+For [Part 1](FlowFuse-platform-strategy.pdf), I decided to take a step back from knowledge graphs and look at the broader evolution of AI adoption in industry. I wanted to give a more macro view of how I see the market and the product evolving, the key trends and how FlowFuse can grow with all the uncertainty that comes with AI.
 
-A team connecting machines can already save time by automating data collection. As it builds more applications, it also builds up production history and knowledge of how its systems work. FlowFuse can use that context to help the team improve both its applications and its operations. That’s how I see the product growing with its customers.
+In particular, I wanted to show how I see the product growing organically and building on itself, with each win enabling future capabilities. For example, as customers build solutions to move and capture data, they also start building up the context that can later help them understand what to improve, both in the solutions themselves and in their industrial processes.
 
-For [Part 2](https://github.com/tabreu8/flowfuse-take-home/issues/1), I chose the AI Agent node because I know Node-RED well enough to describe how someone would build and run an agent inside a flow. I have less experience with the wider FlowFuse platform. Without access to Engineering, I’d have had to make more assumptions to scope a broader platform change.
+For [Part 2](https://github.com/tabreu8/flowfuse-take-home/issues/1), I chose a more focused feature, the AI Agent node. I know Node-RED, but I don’t yet have in-depth knowledge of the wider FlowFuse platform or access to the engineering team. I felt I could go into much more detail with this feature than with some of the broader or more technically complex ones I had in mind.
 
 ## 2. What could change my answer?
 
-I assumed that reusing existing flows as agent tools would be valuable enough to justify native support. I don’t yet know how much FlowFuse already provides, what Engineering could reuse or how often customers ask for this. Those answers could change both sides of my impact versus effort assessment.
+Mostly, a more in-depth knowledge of FlowFuse beyond the Node-RED component, particularly on the engineering side. The technical details can greatly affect the effort involved and, in turn, how I’d prioritise the opportunities based on impact versus effort.
 
-In my first few months, I’d check which strategic decisions are already in place, walk through the product with Engineering and compare incoming requests with what the Solutions team repeatedly builds. I’d ask integrators to show me where their current approach breaks down. If several customers need the same integration before they can use an agent, building that integration first could get us to the same goal faster.
+I’d also like to understand who FlowFuse’s customers are today, what they’re asking for and what’s coming in from potential customers. There may be more natural paths to reach similar end goals. And that’s before taking into account any higher-level strategic decisions that may already have been made that I’m unaware of.
+
+I’d start by going through the product with the engineering team to understand what we could build on, and comparing those incoming requests with what the Solutions team is already building for customers.
 
 ## 3. How did I use AI?
 
-I used AI throughout both parts, but I always started by putting my own ideas on paper. Then I asked AI to research FlowFuse, competitors and the wider market, looking for evidence that supported or challenged my thinking.
+I used AI for almost everything. I always started by proposing my ideas, then asked AI to research FlowFuse, competitors and the wider market to see what supported or contradicted my assumptions.
 
-I used AI to draft the deliverables and build the interactive mockup. At each iteration, I asked it to critique my reasoning and assess how clearly the work communicated what I meant. I made some edits myself and gave AI detailed notes for others.
+I also used it as a brainstorming partner and to produce the first drafts of the deliverables, including the mockup. I then edited them manually or gave AI my notes to make the changes. Throughout the process, I kept asking AI to analyse both the ideas themselves and how well the deliverables communicated them.
 
-I’d estimate I kept about 90% of my original ideas, including the strategy, reasoning, structure and how I wanted to present the argument. For example, I pushed back when AI introduced a special layout for multiple agents. I wanted to show how developers could use familiar Node-RED wiring or call another agent as a tool.
+I’d say I kept about 90% of my original ideas, including the strategy, the structure, the reasoning and how I wanted to communicate it all. For example, when AI suggested a specific layout for multiple agents, I felt that missed the point. To me, it was simply a matter of how you wire the flows together or use agents as tools.
 
-I took on board some technical suggestions, including how to handle execution limits. For Part 2, I also accepted most of the suggestions on wording and how to communicate the requirements to engineering.
+I accepted some of the technical suggestions and, particularly for Part 2, most of the suggestions on writing and communicating the requirements.
 
 ## 4. How did I split my time?
 
-**Part 1 took about two hours.** I’d already formed most of the ideas through experience, so I spent most of that time finding a clear way to communicate how they fit together in two pages.
+**About two hours on Part 1 and two hours on Part 2.**
 
-**Part 2 also took about two hours.** Seeing the idea on screen helped me spot what I wanted to change and explain it to others. I split the time between iterating on the mockup, checking technical approaches, refreshing my market and competitor research and turning the idea into an issue Engineering could pick up.
+For Part 1, I already had most of the ideas from past experience, so I spent most of the time trying to communicate them well.
+
+For Part 2, I also had most of the idea in mind, but I spent some time building the mockup to validate and iterate on it. I find that being able to see what I’m thinking of helps me brainstorm and then communicate the idea to others.
+
+I then worked on explaining the why and the intricacies of the feature, to get from an idea to something close to an engineering-ready issue. I also spent some time validating technical approaches and updating some of the market and competitor research I’d already done.
