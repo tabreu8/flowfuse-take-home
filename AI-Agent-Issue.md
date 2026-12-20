@@ -122,7 +122,7 @@ Customer-specific decision rules, approval screens, a separate multi-agent edito
 
 Success means customers can progress from simple model interactions to more complex agent-driven automation as their needs evolve, while retaining reliability and control.
 
-Track adoption, how customers use more advanced capabilities over time, and whether their applications run reliably in production.
+I’ve defined qualitative outcomes and the metrics I’d track. Setting numerical targets would require current FlowFuse benchmarks, which weren’t available for this assignment.
 
 | Dimension | Metrics |
 | --- | --- |
@@ -131,7 +131,8 @@ Track adoption, how customers use more advanced capabilities over time, and whet
 | Production value | Production deployments, sustained usage and reuse across applications |
 | Reliability | Correct outcomes on reviewed inputs, errors, timeouts and recovery time. Treat unauthorised or duplicate writes as release blockers. |
 
-## Possible evolutions
+<details>
+<summary><strong>Possible evolutions</strong></summary>
 
 - **Central skills library.** Publish versioned skills in FlowFuse so teams can discover and reuse them across instances. Keep credentials and tool permissions local.
 - **Native trace integrations.** Offer [Langfuse](https://langfuse.com/integrations/native/opentelemetry) and [LangSmith](https://docs.langchain.com/langsmith/trace-with-opentelemetry) presets for OTLP endpoints, credentials and project mapping. Let teams verify a redacted test trace from FlowFuse.
@@ -140,7 +141,10 @@ Track adoption, how customers use more advanced capabilities over time, and whet
 - **Agents as FlowFuse platform entities.** Let teams discover and reuse agents, see where each runs and inspect its execution traces.
 - **Agent testing and evaluation.** Save representative inputs, expected outcomes and permitted tool calls. Replay them with simulated writes before deploying changes to prompts, models, tools or knowledge. Flag regressions in accuracy, approval behaviour, latency and cost.
 
-## Technical Details · Proposal for engineering review
+</details>
+
+<details>
+<summary><strong>Technical Details · Proposal for engineering review</strong></summary>
 
 ### Message contract
 
@@ -197,3 +201,5 @@ FlowFuse owns the editor, execution policies and diagnostics. Reuse existing pro
 6. **Execution identity.** Which identity authorises unattended calls? How do we establish a trusted caller independently of message content?
 7. **High availability.** [HA replicas](https://flowfuse.com/docs/user/high-availability/) do not synchronise Persistent Context. How do we route approval replies and isolate sessions across replicas? Which tools support idempotency or reconciliation?
 8. **Testing and reuse.** How do we isolate testing when [environments share resources](https://flowfuse.com/docs/application-guide/app-delivery-methods/)? When would [Project Call](https://flowfuse.com/docs/user/projectnodes/) be preferable to distributing a packaged tool?
+
+</details>
