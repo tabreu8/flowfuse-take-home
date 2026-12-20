@@ -10,6 +10,14 @@ The [interactive version](index.html) lets you compare the core platform roadmap
 
 This is an independent candidate proposal. The roadmap reflects my recommendations for FlowFuse.
 
+## Part 2 · AI Agent node for Node-RED
+
+[Read the GitHub issue](https://github.com/tabreu8/flowfuse-take-home/issues/1) for the proposal, release priorities, acceptance criteria and engineering questions.
+
+[Download the interactive mockup](https://github.com/tabreu8/flowfuse-take-home/raw/refs/heads/main/AI-Agent-Node.html) and open it in a browser. The five simulated flows work offline. Start with **Goods receipt** and compare the two delivery notes to see how the agent chooses tools and requests approval.
+
+[Related proposal · Expose a subflow as an MCP tool](Subflow-MCP-Issue.md)
+
 ## Part 3 · How I worked
 
 [Read the process notes](How-I-worked.md) covering the decisions, assumptions and use of AI behind Part 1. This draft will be updated after Part 2.
