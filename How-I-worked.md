@@ -10,9 +10,9 @@ For [Part 2](https://github.com/tabreu8/flowfuse-take-home/issues/2), I chose a 
 
 ## 2. What could change my answer?
 
-Mostly, a deeper understanding of the engineering effort involved and what customers and prospects are asking for today. Both could change how I prioritise these opportunities. There may be more natural paths to similar end goals, or strategic decisions I’m unaware of.
+Mostly, a more in-depth knowledge of FlowFuse beyond the Node-RED component, particularly on the engineering side. The technical details can greatly affect the effort involved and, in turn, how I’d prioritise the opportunities based on impact versus effort.
 
-In the first few months, I’d ask integrators to show me where they’ve needed an agent and what they’ve already managed to do with ordinary flows or community nodes. I’d work with engineering to reproduce the difficult cases, particularly around approvals and recovery. If we could meet those needs by supporting an existing node, I’d favour that.
+I’d also like to understand who FlowFuse’s customers are today, what they’re asking for and what’s coming in from potential customers. There may be more natural paths to reach similar end goals. And that’s before taking into account any higher-level strategic decisions that may already have been made that I’m unaware of.
 
 ## 3. How did I use AI?
 
