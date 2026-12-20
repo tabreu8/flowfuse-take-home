@@ -6,7 +6,7 @@ For [Part 1](FlowFuse-platform-strategy.pdf), I decided to take a step back from
 
 In particular, I wanted to show how the product can grow organically and build on itself, with each win enabling future capabilities. As customers build solutions to move and capture data, they also start building up the context that can later help them understand what to improve, both in the solutions themselves and in their industrial processes.
 
-For [Part 2](AI-Agent-Issue.md), I chose a more focused feature, the AI Agent node. I know Node-RED much better than the wider FlowFuse platform. Without access to the engineering team, I felt I could go into more detail here than with some of the broader features I had in mind. I also wanted to explore what happens when an application itself needs to run an agent, triggered by an event on the factory floor.
+For [Part 2](https://github.com/tabreu8/flowfuse-take-home/issues/2), I chose a more focused feature, the AI Agent node. I know Node-RED much better than the wider FlowFuse platform. Without access to the engineering team, I felt I could go into more detail here than with some of the broader features I had in mind. I also wanted to explore what happens when an application itself needs to run an agent, triggered by an event on the factory floor.
 
 ## 2. What could change my answer?
 

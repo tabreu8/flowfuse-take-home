@@ -10,7 +10,7 @@ How can each industrial application make the next one easier to build? The inter
 
 ## Part 2 · AI Agent node for Node-RED
 
-[Read the engineering issue](AI-Agent-Issue.md) · [Download the interactive mockup](https://github.com/tabreu8/flowfuse-take-home/raw/refs/heads/product-review/AI-Agent-Node.html)
+[Read the engineering issue](https://github.com/tabreu8/flowfuse-take-home/issues/2) · [Download the interactive mockup](https://github.com/tabreu8/flowfuse-take-home/raw/refs/heads/product-review/AI-Agent-Node.html)
 
 Start with **Goods receipt**. Choose **Preview calls**, then change the sample to **Supplier reference only**. See which lookup is added. Choose **Test flow** to review the proposed write and send an approval or rejection. The five examples use simulated inputs, tools and model responses.
 
